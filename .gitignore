@@ -1,0 +1,32 @@
+# Vivado / EDA Temporary Files
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.dcp
+*.pb
+*.rpt.old
+*.backup.rpt
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+xsim.dir/
+
+# OS / Editor Files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+~$*.docx
+~$*.pptx
+
+# Private / Unpublished Local Files (kept locally, excluded from GitHub)
+docs/bridge_paper.tex
+docs/Vivek_Kurle_Resume.pdf
+push_to_github.bat
